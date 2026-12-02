@@ -12,7 +12,7 @@
 <ul>
 <li>优化：提升了横向滚动卡片时的流畅度。</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Leon-Black/Paster/releases/download/v0.1.9/Paster-0.1.9.zip" length="4438072" type="application/octet-stream" sparkle:edSignature="EZMwVLK8fI53duGoUz+XDTx2hNn1k0fFG0kMu1VcPRDO3aOd4vdSUNi9ixxhxMCfQzdQ982+Dr/21qvSR2FDCg=="/>
+            <enclosure url="https://github.com/Leon-Black/Paster/releases/download/v0.1.9/Paster-v0.1.9.zip" length="4438072" type="application/octet-stream" sparkle:edSignature="EZMwVLK8fI53duGoUz+XDTx2hNn1k0fFG0kMu1VcPRDO3aOd4vdSUNi9ixxhxMCfQzdQ982+Dr/21qvSR2FDCg=="/>
         </item>
         <item>
             <title>0.1.8</title>
@@ -26,7 +26,7 @@
 <li>优化：把所有设置项移到了独立的设置窗口中，精简了顶部菜单的内容。</li>
 <li>优化：大幅降低内存占用，后台常驻更轻巧。</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Leon-Black/Paster/releases/download/v0.1.8/Paster-0.1.8.zip" length="4437978" type="application/octet-stream" sparkle:edSignature="HpJZiU8RVBPGfsLzQMQKp7Ds7Ry/2n/BQIn2z5CAATmwGLSaKRI1qE9l3ZIUQ8k/Zx6C3jMQmUP2HWp/BkKyDA=="/>
+            <enclosure url="https://github.com/Leon-Black/Paster/releases/download/v0.1.8/Paster-v0.1.8.zip" length="4437978" type="application/octet-stream" sparkle:edSignature="HpJZiU8RVBPGfsLzQMQKp7Ds7Ry/2n/BQIn2z5CAATmwGLSaKRI1qE9l3ZIUQ8k/Zx6C3jMQmUP2HWp/BkKyDA=="/>
         </item>
         <item>
             <title>0.1.7</title>
@@ -41,7 +41,7 @@
 <li>优化：提升文档与 PDF 缩略图加载速度。</li>
 <li>优化：调整了搜索栏样式、面板的空状态等细节。</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Leon-Black/Paster/releases/download/v0.1.7/Paster-0.1.7.zip" length="3963268" type="application/octet-stream" sparkle:edSignature="PuwZSPWy+YRiT30J6oQCN6wOcQc3w5E/o8weTax7B5mlylsqUnA2JlSfT2kgDxjS2R6ZmKapsndAsQdb7NIvAg=="/>
+            <enclosure url="https://github.com/Leon-Black/Paster/releases/download/v0.1.7/Paster-v0.1.7.zip" length="3963268" type="application/octet-stream" sparkle:edSignature="PuwZSPWy+YRiT30J6oQCN6wOcQc3w5E/o8weTax7B5mlylsqUnA2JlSfT2kgDxjS2R6ZmKapsndAsQdb7NIvAg=="/>
         </item>
         <item>
             <title>0.1.6</title>
@@ -54,7 +54,7 @@
 <li>新增：现在支持应用内查看说明并安装更新了。</li>
 <li>优化：改进了出错时的提示文案。</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Leon-Black/Paster/releases/download/v0.1.6/Paster-0.1.6.zip" length="3844004" type="application/octet-stream" sparkle:edSignature="4qo1WH858N1+RFVH5e5rxCwEPlWqHl7TMaE3Lom7Lh3Jr7Ca8FNFQ08xQlx4R0FqvXiKrZv0m9/6a3GCphDpBQ=="/>
+            <enclosure url="https://github.com/Leon-Black/Paster/releases/download/v0.1.6/Paster-v0.1.6.zip" length="3844004" type="application/octet-stream" sparkle:edSignature="4qo1WH858N1+RFVH5e5rxCwEPlWqHl7TMaE3Lom7Lh3Jr7Ca8FNFQ08xQlx4R0FqvXiKrZv0m9/6a3GCphDpBQ=="/>
         </item>
         <item>
             <title>0.1.5</title>
@@ -67,7 +67,7 @@
 <li>新增：现在应用支持自动更新了。</li>
 <li>优化：降低文档缩略图内存占用。</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Leon-Black/Paster/releases/download/v0.1.5/Paster-0.1.5.zip" length="3803712" type="application/octet-stream" sparkle:edSignature="L2/E2QAhtqvq2k0yyJcKBxVM/c8sB26Irgkz9J68a4Peww5at7FpjRneyywcoYtYqKCFs83RGTeoFHYAB0lfCg=="/>
+            <enclosure url="https://github.com/Leon-Black/Paster/releases/download/v0.1.5/Paster-v0.1.5.zip" length="3803712" type="application/octet-stream" sparkle:edSignature="L2/E2QAhtqvq2k0yyJcKBxVM/c8sB26Irgkz9J68a4Peww5at7FpjRneyywcoYtYqKCFs83RGTeoFHYAB0lfCg=="/>
         </item>
     </channel>
 </rss>
