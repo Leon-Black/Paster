@@ -3,6 +3,18 @@
     <channel>
         <title>Paster</title>
         <item>
+            <title>0.1.9</title>
+            <pubDate>Wed, 02 Dec 2026 13:44:00 +0800</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>0.1.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>0.1.9（2026-12-02）</h3>
+<ul>
+<li>优化卡片横向滚动与渲染性能，滑动更流畅、渲染开销更低。</li>
+</ul>]]></description>
+            <enclosure url="https://github.com/Leon-Black/Paster/releases/download/v0.1.9/Paster-0.1.9.zip" length="4438072" type="application/octet-stream" sparkle:edSignature="EZMwVLK8fI53duGoUz+XDTx2hNn1k0fFG0kMu1VcPRDO3aOd4vdSUNi9ixxhxMCfQzdQ982+Dr/21qvSR2FDCg=="/>
+        </item>
+        <item>
             <title>0.1.8</title>
             <pubDate>Mon, 30 Nov 2026 21:16:00 +0800</pubDate>
             <sparkle:version>9</sparkle:version>
@@ -10,9 +22,10 @@
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<h3>0.1.8（2026-11-30）</h3>
 <ul>
-<li>新增：为复制/粘贴操作增加提示音反馈。</li>
-<li>优化：把所有设置项移到了独立的设置窗口中，精简了顶部菜单的内容。</li>
-<li>优化：大幅降低内存占用，后台常驻更轻巧。</li>
+<li>新增独立设置窗口，可自定义历史记录保留时长（7 天／30 天）与提示音效，支持使用 <code>⌘W</code> 关闭。</li>
+<li>新增复制、粘贴与操作失败提示音，可分别选择系统音效、即时试听或单独关闭。</li>
+<li>全新面板顶部通知徽章：直观区分暂停记录、快捷键冲突与错误提示，错误提示支持倒计时自动收起并适配“减弱动态效果”。</li>
+<li>大幅优化内存占用：面板收起闲置后自动释放窗口并清理渲染缓存，后台常驻更轻巧。</li>
 </ul>]]></description>
             <enclosure url="https://github.com/Leon-Black/Paster/releases/download/v0.1.8/Paster-0.1.8.zip" length="4437978" type="application/octet-stream" sparkle:edSignature="HpJZiU8RVBPGfsLzQMQKp7Ds7Ry/2n/BQIn2z5CAATmwGLSaKRI1qE9l3ZIUQ8k/Zx6C3jMQmUP2HWp/BkKyDA=="/>
         </item>
