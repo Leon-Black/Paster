@@ -64,7 +64,7 @@
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<h3>0.1.5（2026-11-23）</h3>
 <ul>
-<li>新增：接入应用内自动更新，完成正式开发者签名与苹果公证。</li>
+<li>新增：现在应用支持自动更新了。</li>
 <li>优化：降低文档缩略图内存占用。</li>
 </ul>]]></description>
             <enclosure url="https://github.com/Leon-Black/Paster/releases/download/v0.1.5/Paster-0.1.5.zip" length="3803712" type="application/octet-stream" sparkle:edSignature="L2/E2QAhtqvq2k0yyJcKBxVM/c8sB26Irgkz9J68a4Peww5at7FpjRneyywcoYtYqKCFs83RGTeoFHYAB0lfCg=="/>
