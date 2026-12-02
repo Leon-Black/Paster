@@ -10,7 +10,7 @@
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<h3>0.1.9（2026-12-02）</h3>
 <ul>
-<li>优化：提升了滚动卡片时的流畅度。</li>
+<li>优化：提升了横向滚动卡片时的流畅度。</li>
 </ul>]]></description>
             <enclosure url="https://github.com/Leon-Black/Paster/releases/download/v0.1.9/Paster-0.1.9.zip" length="4438072" type="application/octet-stream" sparkle:edSignature="EZMwVLK8fI53duGoUz+XDTx2hNn1k0fFG0kMu1VcPRDO3aOd4vdSUNi9ixxhxMCfQzdQ982+Dr/21qvSR2FDCg=="/>
         </item>
