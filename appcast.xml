@@ -10,7 +10,7 @@
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<h3>0.1.9（2026-12-02）</h3>
 <ul>
-<li>优化：提升卡片滚动与渲染性能，滑动更流畅。</li>
+<li>优化：提升了滚动卡片时的流畅度。</li>
 </ul>]]></description>
             <enclosure url="https://github.com/Leon-Black/Paster/releases/download/v0.1.9/Paster-0.1.9.zip" length="4438072" type="application/octet-stream" sparkle:edSignature="EZMwVLK8fI53duGoUz+XDTx2hNn1k0fFG0kMu1VcPRDO3aOd4vdSUNi9ixxhxMCfQzdQ982+Dr/21qvSR2FDCg=="/>
         </item>
@@ -36,9 +36,10 @@
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<h3>0.1.7（2026-11-27）</h3>
 <ul>
-<li>新增：原文件缺失时变灰提示，复制或粘贴自动回退为路径文本。</li>
-<li>优化：统一系统文件图标，加快文档与 PDF 缩略图加载。</li>
-<li>优化：升级胶囊式搜索栏并新增清空按钮，微调卡片与空状态细节。</li>
+<li>新增：现在原文件缺失时，卡片里的文件图标会有视觉提示，也会有对应的提示文本。</li>
+<li>优化：统一卡片里的文件图标。加快文档与 PDF 缩略图加载。</li>
+<li>优化：提升文档与 PDF 缩略图加载速度。</li>
+<li>优化：调整了搜索栏样式、面板的空状态等细节。</li>
 </ul>]]></description>
             <enclosure url="https://github.com/Leon-Black/Paster/releases/download/v0.1.7/Paster-0.1.7.zip" length="3963268" type="application/octet-stream" sparkle:edSignature="PuwZSPWy+YRiT30J6oQCN6wOcQc3w5E/o8weTax7B5mlylsqUnA2JlSfT2kgDxjS2R6ZmKapsndAsQdb7NIvAg=="/>
         </item>
@@ -50,8 +51,8 @@
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<h3>0.1.6（2026-11-24）</h3>
 <ul>
-<li>新增：自定义新版本提示弹窗，支持应用内查看说明并安装更新。</li>
-<li>优化：改进更新异常提示文案，并将更新源迁至公开仓库。</li>
+<li>新增：现在支持应用内查看说明并安装更新了。</li>
+<li>优化：改进了出错时的提示文案。</li>
 </ul>]]></description>
             <enclosure url="https://github.com/Leon-Black/Paster/releases/download/v0.1.6/Paster-0.1.6.zip" length="3844004" type="application/octet-stream" sparkle:edSignature="4qo1WH858N1+RFVH5e5rxCwEPlWqHl7TMaE3Lom7Lh3Jr7Ca8FNFQ08xQlx4R0FqvXiKrZv0m9/6a3GCphDpBQ=="/>
         </item>
@@ -64,7 +65,7 @@
             <description><![CDATA[<h3>0.1.5（2026-11-23）</h3>
 <ul>
 <li>新增：接入应用内自动更新，完成正式开发者签名与苹果公证。</li>
-<li>优化：降低文档缩略图内存占用，支持备用更新源自动重试。</li>
+<li>优化：降低文档缩略图内存占用。</li>
 </ul>]]></description>
             <enclosure url="https://github.com/Leon-Black/Paster/releases/download/v0.1.5/Paster-0.1.5.zip" length="3803712" type="application/octet-stream" sparkle:edSignature="L2/E2QAhtqvq2k0yyJcKBxVM/c8sB26Irgkz9J68a4Peww5at7FpjRneyywcoYtYqKCFs83RGTeoFHYAB0lfCg=="/>
         </item>
