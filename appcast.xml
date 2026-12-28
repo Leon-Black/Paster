@@ -3,6 +3,20 @@
     <channel>
         <title>Paster</title>
         <item>
+            <title>1.0.1</title>
+            <pubDate>Mon, 28 Dec 2026 14:36:00 +0800</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>1.0.1（2026-12-28）</h3>
+<ul>
+<li>新增：在设置窗口中增加“自动检查更新”开关。</li>
+<li>优化：简化首次检查更新弹窗，取消后台静默自动下载安装。</li>
+<li>优化：统一“登录时打开”文案，改进展开菜单时搜索框收起体验与图标细节。</li>
+</ul>]]></description>
+            <enclosure url="https://github.com/Leon-Black/Paster/releases/download/v1.0.1/Paster-v1.0.1.zip" length="4523258" type="application/octet-stream" sparkle:edSignature="DHR9Q5Clxht/9x/wF11Ox48v9PYu09IjdCsMvxtAPlN50qd+bKQVobGDeKEJVGU3cYcYnJWc6OtVoaSR8Y5/DQ=="/>
+        </item>
+        <item>
             <title>1.0.0</title>
             <pubDate>Mon, 14 Dec 2026 18:32:00 +0800</pubDate>
             <sparkle:version>11</sparkle:version>
