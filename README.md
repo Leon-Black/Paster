@@ -3,6 +3,7 @@
 一款轻量、原生的 macOS 菜单栏剪贴板历史管理工具。
 
 <img width="1512" height="982" alt="Snipaste_2026-12-31_01-20-10" src="https://github.com/user-attachments/assets/95b625a5-632b-4ae0-99e0-24569a23d70a" />
+
 > 本仓库为 Paster 的公开发布仓库，提供经过开发者签名与苹果官方公证的正式安装包及应用内自动更新服务。
 
 ## 下载与安装
