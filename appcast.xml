@@ -3,6 +3,22 @@
     <channel>
         <title>Paster</title>
         <item>
+            <title>1.1.0</title>
+            <pubDate>Thu, 31 Dec 2026 01:10:00 +0800</pubDate>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>1.1.0（2026-12-31）</h3>
+<ul>
+<li>新增：支持“识别屏幕文字”，可通过快捷键（默认 ⇧⌘S）或菜单框选屏幕区域，自动识别文字并写入剪贴板历史。</li>
+<li>新增：支持自定义“打开剪贴板历史”与“识别屏幕文字”的全局快捷键，并提供冲突提示与一键恢复默认。</li>
+<li>优化：重构设置窗口为原生标签页布局，按“通用”“快捷键”“剪贴板”“提示音”分区展示，切换时高度平滑自适应。</li>
+<li>优化：改进文件与图片卡片的缩略图加载策略，减少重复生成与界面抖动。</li>
+<li>修复：解决部分单图或文件记录在缩略图更新后卡片预览未及时刷新的问题。</li>
+</ul>]]></description>
+            <enclosure url="https://github.com/Leon-Black/Paster/releases/download/v1.1.0/Paster-v1.1.0.zip" length="5128597" type="application/octet-stream" sparkle:edSignature="/yDZ6lknThtltbIZNR0yuTDOWRcquYAdfMgu/qZhctMRGZwdPPmkt6qP5iEFVkri9KyxFEHlEAlUMM7U3PtECQ=="/>
+        </item>
+        <item>
             <title>1.0.1</title>
             <pubDate>Mon, 28 Dec 2026 14:36:00 +0800</pubDate>
             <sparkle:version>12</sparkle:version>
