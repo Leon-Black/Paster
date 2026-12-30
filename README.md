@@ -6,7 +6,7 @@
 
 ## 下载与安装
 
-1. 前往 [Releases 页面](https://github.com/Leon-Black/Paster/releases/latest) 下载最新版本的 `Paster-x.x.x.zip`。
+1. 前往 [Releases 页面](https://github.com/Leon-Black/Paster/releases/latest) 下载最新版本的安装文件（zip 格式的压缩包）。
 2. 双击解压压缩包，将 `Paster.app` 拖入系统的 **应用程序（Applications）** 文件夹。
 3. 首次打开后，Paster 会常驻在屏幕顶部菜单栏；后续可在菜单栏右键或点击 **检查更新…** 获取新版自动更新。
 
