@@ -1,6 +1,6 @@
 # Paster
 
-一款轻量、原生的 macOS 菜单栏剪贴板历史管理工具。
+一款轻量、原生的 macOS 剪贴板管理工具。
 
 <img width="1200" height="360" alt="Cover" src="https://github.com/user-attachments/assets/f4288722-487a-4099-9121-d545e019cfce" />
 
